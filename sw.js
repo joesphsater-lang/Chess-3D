@@ -1,5 +1,5 @@
-// Offline cache for Chess 3D (build 521c0da7d88d)
-const CACHE = 'chess3d-521c0da7d88d';
+// Offline cache for Chess 3D (build bebaab08b8d0)
+const CACHE = 'chess3d-bebaab08b8d0';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png'];
 // (fetched past the browser's own cache, so a new version never stores a copy of the old one)
 self.addEventListener('install', e => {
