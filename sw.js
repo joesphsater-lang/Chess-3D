@@ -1,6 +1,6 @@
-// Offline cache for Chess 3D (build 255d7311f2ec)
-const CACHE = 'chess3d-255d7311f2ec';
-const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png'];
+// Offline cache for Chess 3D (build ba0d9c0e66ec)
+const CACHE = 'chess3d-ba0d9c0e66ec';
+const FILES = ['./', 'index.html', 'cloud.js', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png'];
 // (fetched past the browser's own cache, so a new version never stores a copy of the old one)
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting()));
