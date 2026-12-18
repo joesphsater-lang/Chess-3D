@@ -1,5 +1,5 @@
-// Offline cache for Chess 3D (build 44e381973ee0)
-const CACHE = 'chess3d-44e381973ee0';
+// Offline cache for Chess 3D (build a0b25d53abe3)
+const CACHE = 'chess3d-a0b25d53abe3';
 const FILES = ['./', 'index.html', 'cloud.js', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png'];
 // (fetched past the browser's own cache, so a new version never stores a copy of the old one)
 self.addEventListener('install', e => {
@@ -11,8 +11,9 @@ self.addEventListener('activate', e => {
     .then(() => self.clients.claim()));
 });
 self.addEventListener('fetch', e => {
-  const req = e.request;
-  if (req.method !== 'GET' || new URL(req.url).origin !== self.location.origin) return;
+  const req = e.request, url = new URL(req.url);
+  // (Stockfish's source, a download, is left to the browser: source/)
+  if (req.method !== 'GET' || url.origin !== self.location.origin || url.pathname.includes('/source/')) return;
   e.respondWith(
     caches.match(req, { ignoreSearch: true }).then(hit => hit || fetch(req).then(res => {
       if (res.ok && res.type === 'basic') { const copy = res.clone(); caches.open(CACHE).then(c => c.put(req, copy)); }

@@ -417,9 +417,12 @@ more details.
 
 Chess 3D carries Stockfish's files unmodified and runs it as a program of its
 own: in a separate Web Worker, spoken to over the UCI protocol. The complete
-source code of this build, and how it is built, is at
-https://github.com/nmrugg/stockfish.js (release v19.0.1); Stockfish's own source
-code is at https://github.com/official-stockfish/Stockfish.
+source code of this build, and how it is built, is kept with Chess 3D:
+https://github.com/joesphsater-lang/Chess-3D/tree/main/source (the archive itself:
+https://joesphsater-lang.github.io/Chess-3D/source/stockfish.js-19.0.1.tar.gz,
+with the network built into the Lite engine beside it, nn-61e7af4bb97d.nnue).
+It is a copy of https://github.com/nmrugg/stockfish.js at its release v19.0.1.
+Stockfish's own source code is at https://github.com/official-stockfish/Stockfish.
 
 The GNU General Public License, version 3, follows.
 
