@@ -126,10 +126,12 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 ================================================================================
 Firebase JavaScript SDK 12.19.0 (https://github.com/firebase/firebase-js-sdk), the
-sign-in and database libraries behind accounts and game history, built into cloud.js
+sign-in and database libraries behind accounts, game history and online play, built into
+cloud.js and online.js
 ================================================================================
 
 Copyright Google LLC
+Copyright The Closure Library Authors (its WebChannel library, in online.js)
 
 This source code is licensed under Apache-2.0 apart from the protobuf library
 which is licensed under BSD-3-Clause, both licenses given below.

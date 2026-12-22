@@ -1,7 +1,7 @@
 {
   "name": "Chess 3D",
   "short_name": "Chess 3D",
-  "description": "3D chess with five computer levels, puzzles and two-player mode.",
+  "description": "3D chess: play the computer at five levels, Coach, people online or someone beside you, and solve puzzles.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
