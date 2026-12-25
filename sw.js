@@ -1,5 +1,5 @@
-// Offline cache for Chess 3D (build 944e9c1b4ec7)
-const CACHE = 'chess3d-944e9c1b4ec7';
+// Offline cache for Chess 3D (build 3e5496323569)
+const CACHE = 'chess3d-3e5496323569';
 const FILES = ['./', 'index.html', 'cloud.js', 'online.js', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png'];
 // The Wizard set is large, and not everybody's: it is fetched the first time it is wanted, and kept from then on
 // (below). An update keeps it on as it is, or fetches the new one if it has changed; and never fails for want of it.
