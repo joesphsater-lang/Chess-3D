@@ -1,9 +1,9 @@
-// Offline cache for Chess 3D (build 18ae2a3c505a)
-const CACHE = 'chess3d-18ae2a3c505a';
+// Offline cache for Chess 3D (build d2445b537702)
+const CACHE = 'chess3d-d2445b537702';
 const FILES = ['./', 'index.html', 'cloud.js', 'online.js', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png'];
 // The figurines, the Wizard set and the maps are large, and not everybody's: each is fetched the first time it is wanted, and kept from
 // then on (below). An update keeps them on as they are, or fetches the new one if it has changed; and never fails for want of them.
-const SETS = ['figurines.js?v=93a7c27659', 'wizard.js?v=238bd97a15', 'map-field.js?v=210419d1b8', 'map-island.js?v=0810a73b7a', 'map-forest.js?v=9af0ff67ad', 'map-village.js?v=4f7bb0b79f'];
+const SETS = ['figurines.js?v=1a7d8d8fea', 'wizard.js?v=238bd97a15', 'map-field.js?v=210419d1b8', 'map-island.js?v=0810a73b7a', 'map-forest.js?v=9af0ff67ad', 'map-village.js?v=4f7bb0b79f'];
 const sets = c => Promise.all(SETS.map(f => caches.match(f).then(hit => hit ? c.put(f, hit)
   : caches.match(f.split('?')[0], { ignoreSearch: true }).then(old => old && c.add(new Request(f, { cache: 'reload' })))).catch(() => {})));
 // (fetched past the browser's own cache, so a new version never stores a copy of the old one)
